@@ -1,0 +1,164 @@
+.shift_report_mainContainer {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 24px;
+    font-family: Inter, sans-serif;
+}
+
+.shift_report_statsSection {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+}
+
+.shift_report_pieChartContainer {
+    flex: 1;
+    min-width: 240px;
+    max-width: 452px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 0 24px 24px;
+}
+
+.shift_report_pieChart {
+    width: 100%;
+    max-width: 312px;
+    margin-top: -16px;
+    aspect-ratio: 1;
+    object-fit: contain;
+}
+
+.shift_report_lineChartContainer {
+    flex: 1;
+    min-width: 240px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 18px;
+}
+
+.shift_report_trendChart {
+    flex: 1;
+    min-width: 240px;
+    aspect-ratio: 1.63;
+    object-fit: contain;
+}
+
+.shift_report_shiftReportSection {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.04);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    padding: 24px;
+}
+
+.shift_report_reportHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.shift_report_title {
+    color: #111827;
+    margin: 0;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.shift_report_shiftSelector {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 8px;
+    background: none;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.shift_report_dropdownIcon {
+    width: 14px;
+    aspect-ratio: 1.75;
+}
+
+.shift_report_legend {
+    display: flex;
+    gap: 24px;
+    margin-top: 16px;
+    color: rgba(93, 99, 110, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.shift_report_legendItem {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.shift_report_legendIndicator {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+}
+
+.shift_report_chartContainer {
+    display: flex;
+    margin-top: 24px;
+    gap: 20px;
+}
+
+.shift_report_yAxis {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    color: rgba(93, 99, 110, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.shift_report_barsContainer {
+    display: flex;
+    justify-content: space-between;
+    flex-grow: 1;
+    align-items: flex-end;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.shift_report_xAxis {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 16px;
+    color: rgba(93, 99, 110, 1);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+@media (max-width: 991px) {
+    .shift_report_pieChartContainer {
+        max-width: 100%;
+        padding: 0 20px;
+    }
+
+    .shift_report_trendChart {
+        max-width: 100%;
+    }
+
+    .shift_report_shiftReportSection {
+        padding: 20px;
+    }
+}

@@ -1,0 +1,886 @@
+.user_role_section {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: 100vh;
+  background: #fffdfc;
+  font-family: Inter;
+}
+
+.fwGovb {
+  z-index: 0 !important;
+}
+
+.user_role_container {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: #fffdfc;
+  overflow-y: auto;
+  font-family: Inter;
+}
+
+.user_role_header {
+  position: fixed;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: #fafbfc;
+  width: 100%;
+  z-index: 100;
+  min-height: 65px;
+  border-bottom: 1px solid #0000000F;
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+.user_role_header_text {
+  width: 80vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.user_role_header>hr {
+  margin-top: 10px !important;
+  margin-bottom: 10px !important;
+}
+
+.user_role_top_section {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: 4%;
+}
+
+.user_role_top_container {
+  display: flex;
+  flex-direction: column;
+  background-color: #f8f8f8;
+  width: 100%;
+  height: fit-content;
+  border-top: 1px solid #00000014;
+  border-bottom: 1px solid #00000014;
+
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+}
+
+.settings_tablist {
+  text-transform: capitalize !important;
+
+  font-family: Inter;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  line-height: 16px !important;
+  letter-spacing: -0.20000000298023224px;
+  text-align: left;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+
+}
+
+.user_role_strong_text {
+  display: flex;
+  font-weight: bold;
+  margin-left: 1%;
+  font-size: 28px;
+  color: #27292C;
+}
+
+.user_role_description_text {
+  text-align: left;
+  margin: 0 0 0 1%;
+  font-size: 16px;
+  color: #5d636e;
+  width: 45%;
+}
+
+/* users */
+
+.user_charts_bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+
+}
+
+.user_chart_bottom {
+  background-color: #FFFFFF;
+  width: 98%;
+  margin-left: 1%;
+  margin-right: 1%;
+
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+}
+
+.user_top_table {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.user_bottom_container {
+  background-color: #f8f8f8;
+  width: 98%;
+  height: fit-content;
+  border-top: 1px solid #00000014;
+  border-bottom: 1px solid #00000014;
+  margin: 1%;
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+
+
+}
+
+.user_bottom_image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f5f9;
+  border-radius: 15px;
+  width: 100%;
+  height: 350px;
+}
+
+.user_download_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  color: white !important;
+  border-radius: 10px !important;
+  height: 50px;
+  width: 11vw;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+
+  font-family: Inter Tight;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+
+}
+
+.user_filter_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: white !important;
+  color: #5D636E !important;
+  border-radius: 8px !important;
+  border: 1px solid #00000014 !important;
+  height: 6vh;
+  width: 8vw;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+
+  font-family: Inter Tight;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+/* create user */
+
+/* report top div */
+
+.create_user_charts_top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.create_user_chart_1_top {
+  display: flex;
+  flex-direction: row;
+  background-color: #FFFFFF;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-bottom: 3%;
+  width: 50%;
+  height: 100%;
+  border-radius: 15px;
+  -webkit-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  -moz-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+}
+
+.create_user_top_container_1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-left: 2%;
+  margin-right: 2%;
+  border-radius: 15px;
+}
+
+.create_user_top_content_1 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-right: 1%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_user_top_content_2 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-right: 1%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_user_top_content_3 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-right: 1%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_user_top_content_4 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-left: 2%;
+  margin-right: 2%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+
+}
+
+.create_user_top_content_5 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-left: 2%;
+  margin-right: 2%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+
+}
+
+.create_user_top_content_6 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-left: 2%;
+  margin-right: 2%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_user_top_content_7 {
+  display: flex;
+  background-color: #FFFFFF;
+  height: 100%;
+  width: 75%;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-top: 5%;
+  border-radius: 15px;
+  flex-direction: row;
+  align-items: center;
+
+}
+
+.create_user_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  border-radius: 8px !important;
+  height: 50px;
+  width: 250px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+}
+
+.create_user_disable_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #fbb98a !important;
+  border-radius: 8px !important;
+  height: 50px;
+  width: 250px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+}
+
+.cancel_user_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: white !important;
+  border: 1px solid #0000001F !important;
+  border-radius: 8px !important;
+  height: 50px;
+  width: 150px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+
+}
+
+.create_user_bottom_image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f5f9;
+  border-radius: 15px;
+  width: 100%;
+  height: 350px;
+}
+
+.create_user_download_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  color: white;
+  border-radius: 10px !important;
+  height: 50px;
+  width: 11vw;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+}
+
+/* Target the checkbox and customize its appearance */
+.data-table-checkbox {
+  appearance: none;
+  /* Remove the default checkbox styling */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #F87315;
+  /* Border color */
+  border-radius: 3px;
+  /* Optional: Rounded corners */
+  outline: none;
+  cursor: pointer;
+}
+
+/* When the checkbox is checked */
+.data-table-checkbox:checked {
+  background-color: #F87315;
+  /* Background color */
+  color: white;
+  /* Tick color */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Add a checkmark using :after */
+.data-table-checkbox:checked::after {
+  content: "✓";
+  /* Tick icon */
+  color: white;
+  /* Tick color */
+  font-size: 16px;
+}
+
+/* dropdown */
+
+.create_user_customize1_dropdown {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 60px !important;
+  width: 200px;
+  border-radius: 8px;
+}
+
+.create_user_customize2_dropdown {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60px !important;
+  width: 50px;
+}
+
+.create_user_dropdown {
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  align-items: center;
+  background-color: #FFFFFF;
+  border: 1px solid #E1E3E6;
+  box-shadow: 0px 2px 8px 0px #0000001F;
+  color: black !important;
+  width: 100%;
+  border-radius: 0 0 8px 8px;
+  text-align: left;
+  overflow: hidden;
+  z-index: 100;
+
+}
+
+.create_user_dropdown_option {
+  display: flex;
+  font-size: 16px;
+  margin-top: 1%;
+  margin-bottom: 1%;
+  height: 40px;
+  width: 90%;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 8px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.create_user_dropdown_option:hover {
+  background-color: #F9FAFB;
+}
+
+.create_user_input_size {
+  width: 95%;
+  height: 60px;
+}
+
+/* role */
+
+.role_charts_bottom {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+
+}
+
+.role_chart_bottom {
+  background-color: #FFFFFF;
+  width: 98%;
+  margin-left: 1%;
+  margin-right: 1%;
+
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+}
+
+.role_top_table {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.role_bottom_container {
+  background-color: #f8f8f8;
+  width: 98%;
+  height: fit-content;
+  border-top: 1px solid #00000014;
+  border-bottom: 1px solid #00000014;
+  margin: 1%;
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+
+
+}
+
+.role_bottom_image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f5f9;
+  border-radius: 15px;
+  width: 100%;
+  height: 350px;
+}
+
+.role_download_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  color: white !important;
+  border-radius: 10px !important;
+  height: 50px;
+  width: 11vw;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+}
+
+.role_filter_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: white !important;
+  color: black !important;
+  border-radius: 8px !important;
+  border: 1px solid #00000014 !important;
+  height: 6vh;
+  width: 8vw;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+}
+
+/* create role */
+
+/* report top div */
+
+.create_role_charts_top {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.create_role_chart_1_top {
+  display: flex;
+  flex-direction: row;
+  background-color: #FFFFFF;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-bottom: 3%;
+  width: 50%;
+  height: 100%;
+  border-radius: 15px;
+  -webkit-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  -moz-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+}
+
+.create_role_top_container_1 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-left: 2%;
+  margin-right: 2%;
+  border-radius: 15px;
+}
+
+.create_role_top_content_1 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-right: 1%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_role_top_content_2 {
+  background-color: #FFFFFF;
+  width: 100%;
+  margin-right: 1%;
+  border-radius: 15px;
+  margin-bottom: 2%;
+
+}
+
+.create_role_top_content_3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: #FFFFFF;
+  gap: 3%;
+  margin-left: 1%;
+  margin-right: 3% !important;
+  border-radius: 8px;
+  margin-bottom: 2%;
+
+}
+
+
+.create_role_top_content_7 {
+  display: flex;
+  background-color: #FFFFFF;
+  height: 100%;
+  width: 75%;
+  margin-left: 2%;
+  margin-right: 2%;
+  margin-top: 5%;
+  border-radius: 15px;
+  flex-direction: row;
+  align-items: center;
+
+}
+
+.create_role_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  border-radius: 8px !important;
+  height: 50px;
+  width: 250px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+}
+
+.cancel_role_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: white !important;
+  border: 1px solid #0000001F !important;
+  border-radius: 8px !important;
+  height: 50px;
+  width: 150px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+  text-transform: capitalize !important;
+}
+
+.create_role_bottom_image {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f4f5f9;
+  border-radius: 15px;
+  width: 100%;
+  height: 350px;
+}
+
+.create_role_download_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: #F87315 !important;
+  color: white !important;
+  border-radius: 10px !important;
+  height: 50px;
+  width: 11vw;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.6s;
+
+  font-family: Inter Tight;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+
+.role_top_table {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.role_bottom_container {
+  background-color: #f8f8f8;
+  width: 98%;
+  height: fit-content;
+  border-top: 1px solid #00000014;
+  border-bottom: 1px solid #00000014;
+  margin: 1%;
+  border-radius: 8px;
+  -webkit-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  -moz-box-shadow: 0px 0px 5px 0px #eeeeee8a;
+  box-shadow: 0px 0px 5px 0px #eeeeee8a;
+
+
+}
+
+/* Target the checkbox and customize its appearance */
+.data-table-checkbox {
+  appearance: none;
+  /* Remove the default checkbox styling */
+  width: 20px;
+  height: 20px;
+  border: 2px solid #F87315;
+  /* Border color */
+  border-radius: 3px;
+  /* Optional: Rounded corners */
+  outline: none;
+  cursor: pointer;
+}
+
+/* When the checkbox is checked */
+.data-table-checkbox:checked {
+  background-color: #F87315;
+  /* Background color */
+  color: white;
+  /* Tick color */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Add a checkmark using :after */
+.data-table-checkbox:checked::after {
+  content: "✓";
+  /* Tick icon */
+  color: white;
+  /* Tick color */
+  font-size: 16px;
+}
+
+/* dropdown */
+
+.create_role_customize1_dropdown {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 60px !important;
+  width: 200px;
+  border-radius: 8px;
+}
+
+.create_role_customize2_dropdown {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 60px !important;
+  width: 50px;
+  border: 1px solid #E8E8E8;
+}
+
+.create_role_dropdown {
+  display: flex;
+  position: absolute;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  border: 1px solid #E8E8E8;
+  color: black !important;
+  width: 100%;
+  max-height: 200px;
+  border-radius: 0 0 8px 8px;
+  text-align: left;
+  overflow-y: scroll;
+  position: relative;
+  z-index: 10;
+
+}
+
+.create_role_dropdown_option {
+  display: flex;
+  font-size: 16px;
+  margin-top: 5%;
+  margin-bottom: 5%;
+  padding: 5px 0 5px 0;
+  height: 50px !important;
+  width: 245px;
+  cursor: pointer;
+  text-align: center;
+  border-radius: 8px;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+
+}
+
+.create_role_dropdown_option:hover {
+  background-color: #FAFBFC;
+
+  -webkit-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  -moz-box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+  box-shadow: 0px 0px 5px 0px #EEEEEE8A;
+
+}
+
+.create_role_input_size {
+  width: 95%;
+  height: 60px;
+}
+
+.create_role_filter_button {
+  display: flex !important;
+  flex-direction: row;
+  border: none;
+  background-color: white !important;
+  color: black !important;
+  border-radius: 8px !important;
+  border: 1px solid #00000014 !important;
+  height: 6vh;
+  width: 8vw;
+  cursor: pointer;
+  transition: 0.6s;
+  font-family: Inter Tight;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 16px;
+  text-align: center;
+  text-underline-position: from-font;
+  text-decoration-skip-ink: none;
+}
+
+
+
+/* media query */
+@media only screen and (max-width: 1500px) and (max-height: 768px) {
+  .settings_tablist {
+    font-size: 12px !important;
+    font-weight: bold !important;
+    text-transform: capitalize !important;
+  }
+
+  .user_role_strong_text {
+    font-size: 22px;
+  }
+
+  .user_role_description_text {
+    font-size: 16px;
+    width: 55%;
+  }
+
+  .create_user_input_size {
+    width: 250px !important;
+    height: 60px !important;
+  }
+
+  /* dropdown */
+
+  .create_user_customize1_dropdown {
+    width: 170px !important;
+  }
+
+  .create_user_dropdown {
+    width: 230px !important;
+  }
+
+}

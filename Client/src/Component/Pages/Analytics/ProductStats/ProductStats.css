@@ -1,0 +1,61 @@
+.product_stats_statContainer {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 0;
+}
+
+.product_stats_statInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.product_stats_indicator {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+}
+
+.product_stats_label {
+    color: #111827;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.product_stats_numbers {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.product_stats_count {
+    color: #111827;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.product_stats_percentage {
+    color: #5D636E;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.78px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}

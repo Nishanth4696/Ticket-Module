@@ -1,0 +1,501 @@
+.analytics_new {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 100vh;
+    background: #fafbfc;
+    font-family: "Montserrat", sans-serif;
+}
+
+.analytics_container {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    background: #fafbfc;
+    overflow-y: auto;
+    font-family: "Montserrat", sans-serif;
+}
+
+.analytics_header {
+    position: fixed;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #fafbfc;
+    width: 100%;
+    min-height: 60px;
+    z-index: 100;
+    border-bottom: 1px solid #0000000F;
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.analytics_header_text {
+    width: 80vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.analytics_header>hr {
+    margin-top: 10px !important;
+    margin-bottom: 10px !important;
+}
+
+.analytics_dashboard {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    padding: 0 24px;
+    margin-top: 5%;
+
+}
+
+.analytics_topRow {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.analytics_overviewImage {
+    aspect-ratio: 1.32;
+    object-fit: contain;
+    width: 352px;
+    min-width: 240px;
+    flex-grow: 1;
+}
+
+.analytics_bottomRow {
+    display: flex;
+    gap: 24px;
+    width: 100%;
+}
+
+.analytics_metricsImage {
+    aspect-ratio: 1.63;
+    object-fit: contain;
+    width: 556px;
+    min-width: 240px;
+    flex-grow: 1;
+}
+
+@media (max-width: 991px) {
+    .analytics_dashboard {
+        padding: 16px;
+    }
+
+    .analytics_topRow,
+    .analytics_bottomRow {
+        flex-direction: column;
+    }
+
+    .analytics_overviewImage,
+    .analytics_metricsImage {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* Custom Slider */
+
+.analytics_slider_container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+/* healthbar */
+.analytics_healthbar_card {
+    border-radius: 0;
+    display: flex;
+    width: 500px;
+    height: 360px;
+    flex-direction: column;
+    color: rgba(255, 255, 255, 1);
+    letter-spacing: -0.5px;
+    font: 600 20px/1.3 Inter, sans-serif;
+}
+
+.analytics_healthbar_cardContainer {
+    border-radius: 16px;
+    background-color: rgba(17, 24, 39, 1);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.04);
+    display: flex;
+    width: 100%;
+    height: 100%;
+    flex-direction: column;
+    border: 1px solid rgba(0, 0, 0, 0.04);
+    align-items: center;
+}
+
+.analytics_healthbar_contentWrapper {
+    display: flex;
+    flex-direction: row;
+    position: relative;
+    width: 95%;
+    align-items: start;
+    justify-content: space-between;
+    padding: 24px 4px 8px;
+}
+
+
+
+.analytics_healthbar_backgroundImage {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.analytics_healthbar_statusText {
+    position: relative;
+    margin: 0;
+}
+
+.analytics_healthbar_statusIcon {
+    aspect-ratio: 1;
+    object-fit: contain;
+    object-position: center;
+    width: 18px;
+    margin-top: 4px;
+}
+
+
+
+
+.analytics_healthbar_scoreContainer {
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.25);
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: -2px;
+}
+
+.analytics_healthbar_healthCard {
+    display: flex;
+    flex-direction: column;
+    font-family: Inter, sans-serif;
+    color: #fff;
+    width: 100%;
+}
+
+.analytics_healthbar_cardWrapper {
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 4px rgba(0, 0, 0, 0.08);
+    position: relative;
+    width: auto;
+    /* Allow content to grow */
+    align-items: center;
+
+}
+
+.analytics_healthbar_backgroundImage {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.analytics_healthbar_content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+}
+
+.analytics_healthbar_scoreValue {
+    font-weight: 700;
+    font-size: 80px;
+    letter-spacing: -3px;
+}
+
+.analytics_healthbar_scorePercentage {
+    font-weight: 700;
+    font-size: 24px;
+    color: #fff;
+}
+
+.analytics_healthbar_statusText {
+    text-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+    text-align: center;
+    margin-top: 8px;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytics_healthbar_statusLabel {
+    color: #fff;
+
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 21.78px;
+    letter-spacing: -0.20000000298023224px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytics_healthbar_statusValue {
+    color: #04dd00;
+    font-family: Inter;
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 21.78px;
+    letter-spacing: -0.20000000298023224px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytics_healthbar_visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+
+/* devicetable */
+.analytic_devicetable_tableWrapper {
+    border-radius: 16px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.04);
+    background-color: #fff;
+    overflow: hidden;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    min-width: 240px;
+    flex-grow: 1;
+    width: 556px;
+}
+
+.analytic_devicetable_tableHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px;
+    font-family: Inter, sans-serif;
+}
+
+.analytic_devicetable_title {
+    color: #111827;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_viewAll {
+    color: #f87315;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 8px;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 16px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_viewAll:hover {
+    text-decoration: underline;
+}
+
+.analytic_devicetable_table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.analytic_devicetable_tableHead {
+    background-color: #f3f4f9;
+    border-bottom: 1px solid #e9eaeb;
+}
+
+.analytic_devicetable_headerRow {
+    display: flex;
+    width: 100%;
+}
+
+.analytic_devicetable_headerCell {
+    padding: 13px 16px;
+    color: #5d636e;
+    flex: 1;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 18px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_tableBody {
+    background-color: #fff;
+}
+
+.analytic_devicetable_tableRow {
+    display: flex;
+    border-bottom: 1px solid #e9eaeb;
+}
+
+.analytic_devicetable_deviceCell {
+    flex: 1;
+    padding: 16px;
+}
+
+.analytic_devicetable_deviceInfo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    margin-bottom: 4px;
+}
+
+.analytic_devicetable_deviceNameWrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+
+.analytic_devicetable_deviceIcon {
+    width: 14px;
+    height: 16px;
+    object-fit: contain;
+}
+
+.analytic_devicetable_deviceName {
+    color: #5d6279;
+
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 20px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_statusIcon {
+    width: 10px;
+    height: 8px;
+}
+
+.analytic_devicetable_statusLabel {
+    padding-left: 27px;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 18.2px;
+    letter-spacing: -0.5px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_online {
+    color: #229d00;
+    text-align: left;
+}
+
+.analytic_devicetable_offline {
+    color: #919191;
+    text-align: left;
+}
+
+.analytic_devicetable_modelCell {
+    flex: 1;
+    padding: 26px 16px;
+    color: #5d6279;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+.analytic_devicetable_healthCell {
+    flex: 1.5;
+    padding: 26px 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.analytic_devicetable_healthIcon {
+    width: 14px;
+    height: 14px;
+}
+
+.analytic_devicetable_healthText {
+    color: #5d6279;
+
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 20px;
+    text-align: center;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.analytic_devicetable_timeCell {
+    flex: 1;
+    padding: 26px 16px;
+    color: #5d6279;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+@media (max-width: 991px) {
+    .analytic_devicetable_tableWrapper {
+        max-width: 100%;
+    }
+
+    .analytic_devicetable_headerRow,
+    .analytic_devicetable_tableRow {
+        flex-wrap: wrap;
+    }
+
+    .analytic_devicetable_deviceCell,
+    .analytic_devicetable_modelCell,
+    .analytic_devicetable_healthCell,
+    .analytic_devicetable_timeCell {
+        min-width: 200px;
+    }
+}

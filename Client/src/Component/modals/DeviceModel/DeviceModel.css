@@ -1,0 +1,269 @@
+.device_modal_deviceContainer {
+    border-radius: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.device_modal_deviceCard {
+    display: flex;
+    width: 100%;
+    padding: 0 0 24px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.device_modal_cardHeader {
+    border-radius: 16px 16px 0 0;
+    background-color: rgba(243, 244, 249, 1);
+    width: 91%;
+    display: flex;
+    gap: 20px;
+    font-family: Inter, sans-serif;
+    line-height: 1.3;
+    justify-content: space-between;
+    padding: 20px 24px;
+}
+
+.device_modal_deviceInfo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.device_modal_deviceIcon {
+    aspect-ratio: 1;
+    object-fit: contain;
+    width: 56px;
+}
+
+.device_modal_deviceDetails {
+    display: flex;
+    flex-direction: column;
+    width: 185px;
+}
+
+.device_modal_deviceName {
+    margin: 0;
+    color: #111827;
+    font-family: Inter;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 26px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.device_modal_statusIndicator {
+    display: flex;
+    margin-top: 6px;
+    align-items: center;
+    gap: 4px;
+    font-size: 14px;
+    color: rgba(34, 157, 0, 1);
+    font-weight: 500;
+}
+
+.device_modal_statusDot {
+    background-color: rgba(34, 157, 0, 1);
+    border-radius: 50%;
+    width: 10px;
+    height: 10px;
+}
+
+.device_modal_userAvatar {
+    aspect-ratio: 1.03;
+    object-fit: contain;
+    width: 32px;
+    border-radius: 29px;
+}
+
+.device_modal_healthSection {
+    display: flex;
+    margin-top: 23px;
+    width: 90%;
+    align-items: center;
+    color: rgba(93, 99, 110, 1);
+    justify-content: space-between;
+    font: 16px Inter, sans-serif;
+}
+
+.device_modal_healthStatus {
+    display: flex;
+    flex-direction: column;
+    width: 198px;
+}
+
+.device_modal_healthIndicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+    letter-spacing: -0.1px;
+}
+
+.device_modal_healthIcon {
+    width: 13px;
+}
+
+.device_modal_healthText {
+    margin-top: 12px;
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: -0.20000000298023224px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.device_modal_healthGood {
+    font-family: Inter;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 20px;
+    letter-spacing: -0.20000000298023224px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+    color: rgba(7, 199, 0, 1);
+}
+
+.device_modal_healthImage {
+    width: 80px;
+}
+
+.device_modal_divider {
+    margin: 22px 0;
+    width: 100%;
+    max-width: 432px;
+    height: 1px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.device_modal_metricsSection {
+    width: 90%;
+}
+
+.device_modal_metricHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.device_modal_metricTitle {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    color: rgba(93, 99, 110, 1);
+    font-weight: 500;
+    letter-spacing: -0.1px;
+}
+
+.device_modal_metricValue {
+    color: #111827;
+    font-family: Inter;
+    font-size: 24px;
+    font-weight: 600;
+    line-height: 20px;
+    letter-spacing: -1px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.device_modal_progressBar {
+    margin-top: 16px;
+    width: 100%;
+    display: flex;
+    height: 12px;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.device_modal_progressFilled {
+    background-color: rgba(132, 100, 203, 1);
+    width: 63%;
+}
+
+.device_modal_progressEmpty {
+    background-color: rgba(233, 233, 233, 1);
+    width: 37%;
+}
+
+.device_modal_progressLegend {
+    display: flex;
+    margin-top: 16px;
+    gap: 28px;
+    color: rgba(93, 99, 110, 0.8);
+    font: 500 14px Inter, sans-serif;
+}
+
+.device_modal_legendItem {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.device_modal_legendDot {
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+}
+
+.device_modal_legendDotFilled {
+    background-color: rgba(132, 100, 203, 1);
+}
+
+.device_modal_legendDotEmpty {
+    background-color: rgba(233, 233, 233, 1);
+}
+
+.device_modal_legendValue {
+    color: #111827;
+    font-family: Inter;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 16.94px;
+    text-align: left;
+    text-underline-position: from-font;
+    text-decoration-skip-ink: none;
+
+}
+
+.device_modal_viewDeviceButton {
+    border-radius: 8px;
+    display: flex;
+    margin-top: 31px;
+    width: 100%;
+    max-width: 432px;
+    align-items: center;
+    justify-content: center;
+    color: rgba(248, 115, 21, 1);
+    padding: 16px;
+    font: 600 16px/1 Inter, sans-serif;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    gap: 12px;
+    cursor: pointer;
+}
+
+.device_modal_viewDeviceIcon {
+    width: 16px;
+}
+
+.device_modal_visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}

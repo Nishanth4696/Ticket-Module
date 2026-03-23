@@ -1,0 +1,14 @@
+.popover-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    cursor: pointer;
+    height: 30px;
+    align-items: flex-end;
+}
+
+.popover-container:hover {
+    background-color: rgb(238, 238, 238);
+    border-radius: 5px;
+
+}
