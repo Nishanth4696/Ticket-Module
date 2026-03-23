@@ -1,0 +1,66 @@
+{
+  "name": "ticketservice",
+  "version": "1.0.0",
+  "description": "ticket service for managing tickets",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "lint": "eslint src",
+    "lint:fix": "eslint src --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "docs": "jsdoc -c jsdoc.json",
+    "dev": "nodemon src/server.js",
+    "start": "node src/server.js",
+    "test": "NODE_ENV=test NODE_OPTIONS=--experimental-vm-modules jest --runInBand",
+    "test:watch": "NODE_ENV=test NODE_OPTIONS=--experimental-vm-modules jest --watch",
+    "test:debug": "NODE_ENV=test NODE_OPTIONS=--experimental-vm-modules jest --runInBand --detectOpenHandles",
+    "migrate": "docker exec -i ticketing-postgres psql -U authuser -d postgres < database/migrations/create-tickets-table.sql",
+    "migrate:all": "docker exec -i ticketing-postgres psql -U authuser -d postgres < database/migrations/create-tickets-table.sql && docker exec -i ticketing-postgres psql -U authuser -d postgres < database/migrations/add-pgvector-knowledge-base.sql && docker exec -i ticketing-postgres psql -U authuser -d postgres < database/migrations/add-channel-column.sql"
+  },
+  "nodemonConfig": {
+    "watch": [
+      "src"
+    ],
+    "ext": "js,json",
+    "ignore": [
+      "uploads",
+      "logs",
+      "*.json"
+    ]
+  },
+  "keywords": [
+    "express",
+    "postgres",
+    "redis",
+    "whatsapp",
+    "ticketing",
+    "service"
+  ],
+  "author": "",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@azure/storage-blob": "^12.31.0",
+    "axios": "^1.13.6",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-validator": "^7.3.1",
+    "ioredis": "^5.10.0",
+    "jsonwebtoken": "^9.0.3",
+    "openai": "^4.98.0",
+    "pg": "^8.19.0",
+    "redis": "^5.8.2"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.3",
+    "eslint": "^9.39.3",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-jsdoc": "^62.7.1",
+    "jest": "^30.2.0",
+    "jsdoc": "^4.0.5",
+    "nodemon": "^3.1.14",
+    "prettier": "^3.8.1",
+    "supertest": "^7.2.2"
+  }
+}

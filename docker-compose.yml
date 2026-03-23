@@ -1,0 +1,56 @@
+services:
+  postgres:
+    image: pgvector/pgvector:pg16
+    container_name: ticketing-postgres
+    environment:
+      POSTGRES_USER: authuser
+      POSTGRES_PASSWORD: authpass
+      POSTGRES_DB: postgres
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./storage/postgres:/var/lib/postgresql/data   # ← postgres DB files
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U authuser -d postgres"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    container_name: ticketing-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - ./storage/redis:/data   # ← redis session data
+
+  authservice:
+    build:
+      context: ./authservice
+    container_name: authservice
+    env_file:
+      - ./authservice/.env
+    ports:
+      - "4000:4000"
+    volumes:
+      - ./storage/authservice/logs:/app/logs         # ← auth service logs
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  ticketservice:
+    build:
+      context: ./ticketservice
+    container_name: ticketservice
+    env_file:
+      - ./ticketservice/.env
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./storage/ticketservice/logs:/app/logs       # ← ticket service logs
+      - ./storage/ticketservice/uploads:/app/uploads # ← ticket attachments
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_started
